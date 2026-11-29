@@ -63,3 +63,5 @@ uidd リポジトリは public のため、クライアントは自身の権限�
 ## 運用ルール
 
 aidd と同じ: 1ファイル1関心事 / 2回ルール / README がインデックス / 重複禁止 / 受動ドキュメント禁止。詳細は[設計書](docs/superpowers/specs/2026-07-12-uidd-design.md)の「運用ルール」。
+
+ほかに、コミットするファイルにローカルの絶対パス (`/Users/<名前>/` など) を書かない。公開リポジトリで開発者のユーザー名が公開されるため。CI が `scripts/check-local-paths.sh` で検査する (手元でも `bash scripts/check-local-paths.sh` で実行できる)。
