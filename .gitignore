@@ -1,3 +1,6 @@
 .claude/settings.local.json
 .DS_Store
 .superpowers/
+# aidd run records (raw tool output with absolute paths); .aidd/ settings and decisions stay tracked
+/.aidd/autonomous-review/
+/.aidd/issue-implement/
