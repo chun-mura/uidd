@@ -1,5 +1,10 @@
 # uidd — UI-Driven Development Toolkit
 
+> [!WARNING]
+> **uidd は退役した (2026-12-05)。このリポジトリは archive する。新しく使い始めないこと。**
+> 代わりに、aidd の `issue-implement` の UI の検証 (画面を操作してスクリーンショットで確かめ、利用側の VRT・a11y・Storybook のテストを実行する) と `test-perspectives` の UI の分類 (uidd の WCAG の6項目を取り込んだ)、Storybook 公式の AI 向け skills / MCP、Claude in Chrome、Playwright MCP、`frontend-design`、Figma 公式 plugin を使う。経緯は chun-mura/aidd#362。
+> 以下は退役前の説明で、今後は更新しない。
+
 Storybook を中心とした UI 提案・デザインシステム構築ワークフローのプラグイン (Claude Code・Codex・Cursor で使える)。デザインシステム / UI パーツ / Storybook の作成・更新・レビュー・検証と、クライアント向け提案フローを仕組み化する。
 
 **棲み分け**: process は superpowers、汎用 task (design-review / test-perspectives 等) は [aidd](https://github.com/chun-mura/aidd)、UI ドメイン特化が uidd。詳細は [設計書](docs/superpowers/specs/2026-07-12-uidd-design.md)。
@@ -37,7 +42,6 @@ uidd リポジトリは public のため、クライアントは自身の権限�
 2. **クライアント側の導入手順**: 上記「個人で使う」と同じ2コマンド (`/plugin marketplace add chun-mura/uidd` → `/plugin install uidd@uidd`) を案内する
 3. **ライセンス**: [MIT](LICENSE)。再配布・改変を制限しない
 4. **更新の配信**: `plugin.json` の `version` に固定配信される。リリース時は必ず version を上げて CHANGELOG に記録する (運用ルール3)。クライアント側は `/plugin update uidd` で追従する。破壊的変更を出す場合は CHANGELOG に明記し、事前に連絡する
-5. **プロジェクト単位の自動導入**: クライアント案件のリポジトリに書き込み権限があり、チーム全員へ自動でインストール提案したい場合は、aidd 運用ルール8 と同じ方式 (`.claude/settings.json` への team-settings マージ) を検討する。uidd 側の team-settings テンプレートは未整備 (必要になったタイミングで追加する)
 
 ## インデックス
 
